@@ -1,0 +1,8 @@
+# Code owners for pytorch/alerting-infra, by component.
+# OWNERS.md in this repo says what each component is and who owns it.
+# GitHub uses the LAST matching line for a path, so broad lines come first.
+# Owners without write access to this repo are left out here (GitHub would ignore
+# them); OWNERS.md names them.
+
+# Observability and alerting: this whole repo
+*                                                                @jeanschmidt @atalman
